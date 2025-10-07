@@ -1,0 +1,2 @@
+bz2_solver_pkg
+-DCATKIN_DEVEL_PREFIX=/home/vboxuser/bz2_ws/devel -DCMAKE_INSTALL_PREFIX=/home/vboxuser/bz2_ws/install -G Unix Makefiles

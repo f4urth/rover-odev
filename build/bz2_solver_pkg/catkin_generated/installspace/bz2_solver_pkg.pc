@@ -1,0 +1,8 @@
+prefix=/home/vboxuser/bz2_ws/install
+
+Name: bz2_solver_pkg
+Description: Description of bz2_solver_pkg
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
